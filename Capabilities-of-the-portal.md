@@ -20,6 +20,6 @@ Applicants are the end-users of the portal who can look at the projects and appl
 ***
 
 > ## Notes:
-> * There are no limits to how many projects a mentor can mentor and no limit on the number of projects an applicants can apply to(and get selected) 
+> * There are no limits to how many projects a mentor can mentor and on the number of projects an applicant can apply to(and get selected as well) 
 > * All the account types can log in/log out but only the applicants can sign up
 > * All the account types can change their password at their will
