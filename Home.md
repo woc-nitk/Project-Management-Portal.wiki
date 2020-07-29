@@ -1,11 +1,11 @@
 ## Welcome to the Project-Management-Portal wiki!
 
-### [Setup](../Setup)
+### [Setup](Setup)
 
-### [Capabilities](../Capabilities-of-the-portal)
+### [Capabilities](Capabilities-of-the-portal)
 
-### [GraphQL Queries](../GraphQL-queries)
+### [GraphQL Queries](GraphQL-queries)
 
-### [GraphQL Mutations](../GraphQL-mutations)
+### [GraphQL Mutations](GraphQL-mutations)
 
-### [Database Design](../Database-schema)
+### [Database Design](Database-schema)
