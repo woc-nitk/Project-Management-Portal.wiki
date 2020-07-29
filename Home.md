@@ -2,10 +2,10 @@
 
 ### [Setup](../Setup)
 
-### [Capabilities](../Capabilities)
+### [Capabilities](../Capabilities-of-the-portal)
 
-### [GraphQL Queries](../Setup)
+### [GraphQL Queries](../GraphQL-queries)
 
-### [GraphQL Mutations](../Capabilities)
+### [GraphQL Mutations](../GraphQL-mutations)
 
-### [Database Design](../Database)
+### [Database Design](../Database-schema)
